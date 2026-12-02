@@ -33,6 +33,11 @@ h1,h2,h3,h4{margin:0;letter-spacing:-.02em}
 .tb-right{display:flex;align-items:center;gap:18px}
 .tb-chat{background:#fff;color:var(--blue);font-weight:600;padding:9px 18px;border-radius:3px;white-space:nowrap}
 .tb-chat:hover{text-decoration:none;background:#eef1ff}
+.lang{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;letter-spacing:.02em;color:#a8b4ff;white-space:nowrap}
+.lang b{color:#fff}
+.lang i{font-style:normal;opacity:.4}
+.lang:hover{text-decoration:none}
+.lang:hover span{color:#fff}
 .socials{display:flex;gap:14px}
 .socials svg{width:16px;height:16px;fill:#fff;opacity:.9}
 .socials a:hover svg{opacity:1}
@@ -169,7 +174,8 @@ footer ul a:hover{color:#fff}
 }
 @media (max-width:760px){
   body{font-size:16px}
-  .tb-left a:nth-child(1){display:none}
+  .tb-left{display:none}
+  .tb-right{gap:12px}
   .tb-right .socials{display:none}
   .menu{display:none}
   .nav .wrap{min-height:72px}
